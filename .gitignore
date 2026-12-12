@@ -9,3 +9,6 @@ _site/
 # Ruby
 vendor/bundle
 .bundle/
+
+# temporary
+prized_pages/

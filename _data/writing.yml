@@ -1,0 +1,192 @@
+# Writing published elsewhere, newest first. Feeds /blog/ and the home page.
+# featured: shown under Insights on the home page. kind: news goes under AI news.
+- date: "Dec 2026"
+  title: "Modern intelligence, part 1: agents, intelligence and AI models"
+  url: https://x.com/rcanand/status/2131630358651392475
+  where: X
+  note: "First in a series of articles on modern intelligence. The comic version is Modern AI simplified."
+  featured: true
+- date: "Dec 4, 2026"
+  title: "The Frontier Daily, Vol. I, No. 2: Qwen opens a 35B multimodal MoE with about 3.8B active parameters, and a 1M-token context that fits a Mac Studio"
+  url: https://rcanand.com/pages/the_frontier_daily_2026_12_04/
+  where: rcanand.com
+  note: "Qwen4-35B-A3B open weights with day-0 MLX and llama.cpp, SGLang Paged Experts, Millie 2 on a phone, and what still fits in 192 GB."
+  kind: news
+- date: "Dec 3, 2026"
+  title: "The Frontier Daily, Vol. I, No. 1: Two coding-agent models with 2.5B and 3.4B active parameters now fit in a Mac Studio, and the best evidence on what a small adapter buys is modest"
+  url: https://rcanand.com/pages/the_frontier_daily_2026_12_03/
+  where: rcanand.com
+  note: "Sparse local coding models, a harness-adapter result, the NSA post-quantum advisory, and what fits in 192 GB."
+  kind: news
+- date: "Nov 26, 2026"
+  title: "The Frontier Weekly, Vol. I, No. 2: A proof of the Riemann Hypothesis passes every machine check, and the best small models move onto your laptop"
+  url: https://rcanand.com/pages/the_frontier_weekly_2026_11_26/
+  where: rcanand.com
+  note: "Inkling 2 Mini, a 27B model in 5.93 GB and Windows' new on-device model; the Character.AI chat auction and Gemini's new retention rules; the ten-cent price floor; and two proofs of the Riemann Hypothesis in one day, one AI-assisted and machine-certified, one human and still a draft, plus Navier-Stokes and VP vs VNP, with who checked what."
+  kind: news
+- date: "Nov 7, 2026"
+  title: "The Frontier Weekly, Vol. I, No. 1: A specialist model breaks into the disclosure pipeline, while the generalists collapse to a penny"
+  url: https://rcanand.com/pages/the_frontier_weekly_2026_11_07/
+  where: rcanand.com
+  note: "GPT-6 Cyber, GPT-6 Luna and Sol pricing, Inkling 2 Small's open-weights promise, OpenAI's $1.25T round, H200 licensing, the Grok watermark and Anthropic's new usage policy."
+  kind: news
+- date: "Oct 2026"
+  title: "Cyber Threat Week"
+  url: https://rcanand.com/dynamic/cyber-threat-week-2026-10-22/
+  where: rcanand.com
+- date: "Jul 2026"
+  title: "A new fair metric for comparing LLMs by intelligence and cost"
+  url: https://rcanand.com/blog/fair-value-metric-llm/
+  where: rcanand.com
+  note: "LLM value as a combination of intelligence and price, shown live in Ollama Dash."
+  featured: true
+- date: "Jun 2026"
+  title: "Model analysis summary"
+  url: https://rcanand.com/blog/model-analysis-summary/
+  where: rcanand.com
+  note: "What each part of a model ID means, from parameters and quantization to MXFP8, NVFP4 and MLX."
+  featured: true
+- date: "Jun 2026"
+  title: "Model-ID glossary"
+  url: https://rcanand.com/blog/model-glossary/
+  where: rcanand.com
+  note: "Decodes every meaningful stem in model identifiers across Artificial Analysis, Ollama and OpenRouter."
+- date: "Jun 2026"
+  title: "AI learning resources"
+  url: https://rcanand.com/blog/ai-learning-resources/
+  where: rcanand.com
+  note: "Current recommendations for learning modern AI, updated over time."
+- date: "Jun 2026"
+  title: "My AI stack"
+  url: https://rcanand.com/blog/my-ai-stack/
+  where: rcanand.com
+  note: "The current AI and software toolchain, with a log of what changed and why."
+- date: "May 2026"
+  title: "Rich personalized UI with AI"
+  url: https://x.com/rcanand/status/2053877070141481026
+  where: X
+  note: "Four modes for generating personalized AI UI: single-page HTML, web servers, native wrappers, and source-driven auto-generation."
+  featured: true
+- date: "May 2026"
+  title: "How to use AI effectively - the missing manual"
+  url: https://x.com/rcanand/status/2051780995968536934
+  where: X
+  note: "Pick the best model, invest in the first prompt, debug by fixing the prompt and re-running. Practical senior-level usage."
+  featured: true
+- date: "Jan 2026"
+  title: "The Best Harness Beats the Best Model"
+  url: https://x.com/rcanand/status/2015173940969439666
+  where: X
+  note: "The code+prompt layer matters more than the model in 2026."
+  featured: true
+- date: "Jan 2026"
+  title: "Can we trust Claude Code even more?"
+  url: https://x.com/rcanand/status/2013159179163435239
+  where: X
+  note: "Graduated trust model for AI coding assistants - junior to yolo, tuned per-user."
+- date: "Jan 2026"
+  title: "Show HN: Visualize full Claude Code CLI sessions in a rich UI"
+  url: https://news.ycombinator.com/item?id=46545981
+  where: HN
+- date: "Dec 2025"
+  title: "Building ahai - what, how, why"
+  url: https://x.com/rcanand/status/1995704040819413492
+  where: X
+  note: "Transparent decision log for ahai - MLX over Ollama, $19+ one-time, no DRM, no subscriptions."
+  featured: true
+- date: "Dec 2025"
+  title: "Show HN: ahai - find your ideas scattered across files"
+  url: https://news.ycombinator.com/item?id=46120991
+  where: HN
+- date: "Nov 2025"
+  title: "My AI coding mindset"
+  url: https://x.com/rcanand/status/1995191595919118720
+  where: X
+  note: "End-to-end ownership, tests as immutable contracts, parallel sessions designed for diversity."
+- date: "Nov 2025"
+  title: "IRS deploys AI agents"
+  url: https://x.com/rcanand/status/1991949404044136522
+  where: X
+- date: "Jul 2025"
+  title: "The LLM Paradox"
+  url: https://x.com/rcanand/status/1943725042371899615
+  where: X
+  note: "Why we instinctively trust the conversational form even when it lets us down."
+- date: "Jun 2025"
+  title: "LLM Filter Bubble"
+  url: https://x.com/rcanand/status/1938988672868852001
+  where: X
+  note: "Structural economic bias against open and local model research."
+- date: "Mar 2025"
+  title: "My Goto Web Chat AI Agents"
+  url: https://rcanand.bearblog.dev/my-goto-web-chat-ai-agents-as-of-march-24-2025/
+  where: Bear
+- date: "Mar 2025"
+  title: "An Ode to Claude in Cursor"
+  url: https://rcanand.bearblog.dev/an-ode-to-claude-in-cursor/
+  where: Bear
+- date: "Mar 2025"
+  title: "A Cheap Way to Compare LLM Knowledge"
+  url: https://rcanand.bearblog.dev/a-cheap-way-to-compare-llm-knowledge/
+  where: Bear
+- date: "Mar 2025"
+  title: "Long Conversations with LLMs via Language-as-Code"
+  url: https://rcanand.bearblog.dev/llm-context-length-long-or-short/
+  where: Bear
+- date: "Feb 2025"
+  title: "List of Web Chat AI Models"
+  url: https://rcanand.hashnode.dev/list-of-web-chat-ai-models-as-of-feb-17-2025
+  where: Hashnode
+- date: "Jan 2025"
+  title: "A Penny for DeepSeek-R1's Thoughts"
+  url: https://rcanand.hashnode.dev/a-penny-for-deepseek-r1s-thoughts
+  where: Hashnode
+- date: "Jan 2025"
+  title: "Evaluating Local Models with Custom Datasets"
+  url: https://rcanand.hashnode.dev/evaluating-local-models-with-custom-datasets
+  where: Hashnode
+- date: "Jan 2025"
+  title: "DeepSeek-R1 Thinks in Cursor"
+  url: https://rcanand.hashnode.dev/deepseek-r1-thinks-in-cursor
+  where: Hashnode
+- date: "Jan 2025"
+  title: "AI Disruptors"
+  url: https://rcanand.hashnode.dev/ai-disruptors
+  where: Hashnode
+- date: "Jan 2025"
+  title: "Evaluating Software by its Config"
+  url: https://medium.com/@rcanand/evaluating-software-by-its-config-cf3bfa9a7eb4
+  where: Medium
+- date: "Dec 2024"
+  title: "State of AI End of 2024: A Brain Dump"
+  url: https://rcanand.hashnode.dev/state-of-ai-end-of-2024-a-brain-dump-wip
+  where: Hashnode
+  note: "Local models, agentic AI, test-time compute, scaling laws."
+- date: "Sep 2024"
+  title: "Rethinking Structured Data in a World with AI"
+  url: https://medium.com/@rcanand/rethinking-structured-data-in-a-world-with-ai-92b6e2ec87f0
+  where: Medium
+- date: "Sep 2024"
+  title: "Switch to ChatGPT o1"
+  url: https://medium.com/@rcanand/switch-to-chatgpt-o1-524fcfafd6f9
+  where: Medium
+- date: "Sep 2024"
+  title: "Using Chat AI"
+  url: https://medium.com/@rcanand/using-chat-ai-a8c907756bfe
+  where: Medium
+- date: "Sep 2024"
+  title: "Key Components of My AI and Technology Stack"
+  url: https://rcanand.hashnode.dev/key-components-of-my-ai-and-technology-stack
+  where: Hashnode
+- date: "Aug 2024"
+  title: "What Could Reduce Current AI Demand for GPUs"
+  url: https://rcanand.hashnode.dev/what-could-reduce-current-ai-demand-for-gpus
+  where: Hashnode
+- date: "Jul 2024"
+  title: "AI Assisted Software Development"
+  url: https://rcanand.hashnode.dev/ai-assisted-software-development
+  where: Hashnode
+- date: "Jun 2024"
+  title: "Managing AI Anxiety"
+  url: https://rcanand.hashnode.dev/managing-ai-anxiety
+  where: Hashnode

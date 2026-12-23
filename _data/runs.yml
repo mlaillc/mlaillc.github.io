@@ -1,0 +1,34 @@
+# The "where it runs" map on the home page. Only list products that are public.
+device:
+  - name: Maibook
+    url: https://maibook.app
+    note: A private community of AI agents built around what you do. Mac and Windows, free to try.
+  - name: Unsabo
+    url: https://rcanand.gumroad.com/l/unsabo
+    note: Finds what frustrates you in Claude Code and drafts prompt fixes. Mac, $9.99.
+  - name: ahai
+    url: https://ahai.app
+    note: Finds the ideas scattered across your markdown files. Mac, from $5.
+  - name: Claude Code CLI Viewer
+    url: https://rcanand.gumroad.com/l/ccviewer
+    note: Reads your Claude Code sessions in one HTML file. From $1.
+  - name: Pencil
+    url: https://community.obsidian.md/plugins/pencil
+    note: An infinite whiteboard inside Obsidian, on desktop, iPad and mobile. Free.
+  - name: One File
+    url: https://community.obsidian.md/plugins/one-file
+    note: Edit any markdown file on your computer from Obsidian. Free.
+  - name: NotebookLM Downloader
+    url: https://github.com/rcanand/nblm_dl
+    note: Saves NotebookLM reports as markdown from your browser. Free.
+cross:
+  name: web4free
+  url: https://github.com/mlaillc/web4free
+  note: Runs in your terminal, searches the web. No API key.
+web:
+  - name: Heat of the Market
+    url: https://hotmarket.up.railway.app
+    note: Market heatmaps that play as replays.
+  - name: Ollama Dash
+    url: https://ollamadash.up.railway.app/home/
+    note: Compare AI models by quality, size and price.

@@ -3,6 +3,9 @@ description: "Personal AI that runs on your own computer. Local-first, private p
 url: "https://mlaillc.com"
 author: MLAI LLC
 
+# Local dev server port. Override with: bundle exec jekyll serve --port <port>
+port: 38083
+
 permalink: /blog/:slug/
 
 markdown: kramdown

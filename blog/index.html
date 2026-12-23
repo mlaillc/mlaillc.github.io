@@ -6,12 +6,8 @@ permalink: /blog/
 <main>
   <header class="hero">
     <div class="container">
-      <p class="hero-eyebrow">Blog</p>
-      <h1>Blog.</h1>
-      <p class="hero-desc">
-        Current technical/AI blog. Personal blog
-        <a href="https://rcanand.github.io/blog/">here</a>.
-      </p>
+      <h1>Blog</h1>
+      <p class="hero-desc">AI and technical writing, here and everywhere else it was published. Personal posts are on <a href="https://rcanand.com/blog/">rcanand.com</a>.</p>
     </div>
   </header>
 
@@ -30,8 +26,8 @@ permalink: /blog/
                 <span class="blog-date">{{ p.date | date: "%b %-d, %Y" }}</span>
                 <span class="blog-title">
                   <a href="{{ p.url }}">{{ p.title }}</a>
-                  {% if p.excerpt %}<br><span style="color:var(--text-dim); font-weight:normal; font-size:0.9em;">{{ p.excerpt | strip_html | strip_newlines | truncate: 240 }}</span>{% endif %}
-                  {% if p.tags.size > 0 %}<br><span class="post-tag-row">{% for t in p.tags limit:4 %}<a class="post-tag" href="/blog/tag/{{ t | downcase }}/">{{ t }}</a> {% endfor %}</span>{% endif %}
+                  {% if p.excerpt %}<span class="post-excerpt">{{ p.excerpt | strip_html | strip_newlines | truncate: 240 }}</span>{% endif %}
+                  {% if p.tags.size > 0 %}<span class="post-tag-row">{% for t in p.tags limit:4 %}<a class="post-tag" href="/blog/tag/{{ t | downcase }}/">{{ t }}</a> {% endfor %}</span>{% endif %}
                 </span>
                 <span class="blog-read"></span>
               </li>
@@ -45,44 +41,18 @@ permalink: /blog/
   <section>
     <div class="container">
       <div class="sec-head">
-        <h2>Elsewhere</h2>
+        <h2>Published elsewhere</h2>
       </div>
       <ul class="blog-list">
-        <li><span class="blog-date">May 2026</span><span class="blog-title"><a href="https://x.com/rcanand/status/2051780995968536934" target="_blank">How to use AI effectively - the missing manual</a><br><span style="color: var(--text-dim); font-size: 0.9em; font-weight: 400;">Pick the best model, invest in the first prompt, debug by fixing the prompt and re-running. Practical senior-level usage.</span></span><span class="blog-read">X</span></li>
-        <li><span class="blog-date">Jan 2026</span><span class="blog-title"><a href="https://x.com/rcanand/status/2015173940969439666" target="_blank">The Best Harness Beats the Best Model</a><br><span style="color: var(--text-dim); font-size: 0.9em; font-weight: 400;">The code+prompt layer matters more than the model in 2026.</span></span><span class="blog-read">X</span></li>
-        <li><span class="blog-date">Jan 2026</span><span class="blog-title"><a href="https://x.com/rcanand/status/2013159179163435239" target="_blank">Can we trust Claude Code even more?</a><br><span style="color: var(--text-dim); font-size: 0.9em; font-weight: 400;">Graduated trust model for AI coding assistants - junior to yolo, tuned per-user.</span></span><span class="blog-read">X</span></li>
-        <li><span class="blog-date">Jan 2026</span><span class="blog-title"><a href="https://news.ycombinator.com/item?id=46545981" target="_blank">Show HN: Visualize full Claude Code CLI sessions in a rich UI</a></span><span class="blog-read">HN</span></li>
-        <li><span class="blog-date">Dec 2025</span><span class="blog-title"><a href="https://x.com/rcanand/status/1995704040819413492" target="_blank">Building ahai - what, how, why</a><br><span style="color: var(--text-dim); font-size: 0.9em; font-weight: 400;">Transparent decision log for ahai - MLX over Ollama, $19+ one-time, no DRM, no subscriptions.</span></span><span class="blog-read">X</span></li>
-        <li><span class="blog-date">Dec 2025</span><span class="blog-title"><a href="https://news.ycombinator.com/item?id=46120991" target="_blank">Show HN: ahai - find your ideas scattered across files</a></span><span class="blog-read">HN</span></li>
-        <li><span class="blog-date">Nov 2025</span><span class="blog-title"><a href="https://x.com/rcanand/status/1995191595919118720" target="_blank">My AI coding mindset</a><br><span style="color: var(--text-dim); font-size: 0.9em; font-weight: 400;">End-to-end ownership, tests as immutable contracts, parallel sessions designed for diversity.</span></span><span class="blog-read">X</span></li>
-        <li><span class="blog-date">Nov 2025</span><span class="blog-title"><a href="https://x.com/rcanand/status/1991949404044136522" target="_blank">IRS deploys AI agents</a></span><span class="blog-read">X</span></li>
-        <li><span class="blog-date">Jul 2025</span><span class="blog-title"><a href="https://x.com/rcanand/status/1943725042371899615" target="_blank">The LLM Paradox</a><br><span style="color: var(--text-dim); font-size: 0.9em; font-weight: 400;">Why we instinctively trust the conversational form even when it lets us down.</span></span><span class="blog-read">X</span></li>
-        <li><span class="blog-date">Jun 2025</span><span class="blog-title"><a href="https://x.com/rcanand/status/1938988672868852001" target="_blank">LLM Filter Bubble</a><br><span style="color: var(--text-dim); font-size: 0.9em; font-weight: 400;">Structural economic bias against open and local model research.</span></span><span class="blog-read">X</span></li>
-        <li><span class="blog-date">Mar 2025</span><span class="blog-title"><a href="https://rcanand.bearblog.dev/my-goto-web-chat-ai-agents-as-of-march-24-2025/" target="_blank">My Goto Web Chat AI Agents</a></span><span class="blog-read">Bear</span></li>
-        <li><span class="blog-date">Mar 2025</span><span class="blog-title"><a href="https://rcanand.bearblog.dev/an-ode-to-claude-in-cursor/" target="_blank">An Ode to Claude in Cursor</a></span><span class="blog-read">Bear</span></li>
-        <li><span class="blog-date">Mar 2025</span><span class="blog-title"><a href="https://rcanand.bearblog.dev/a-cheap-way-to-compare-llm-knowledge/" target="_blank">A Cheap Way to Compare LLM Knowledge</a></span><span class="blog-read">Bear</span></li>
-        <li><span class="blog-date">Mar 2025</span><span class="blog-title"><a href="https://rcanand.bearblog.dev/llm-context-length-long-or-short/" target="_blank">Long Conversations with LLMs via Language-as-Code</a></span><span class="blog-read">Bear</span></li>
-        <li><span class="blog-date">Feb 2025</span><span class="blog-title"><a href="https://rcanand.hashnode.dev/list-of-web-chat-ai-models-as-of-feb-17-2025" target="_blank">List of Web Chat AI Models</a></span><span class="blog-read">Hashnode</span></li>
-        <li><span class="blog-date">Jan 2025</span><span class="blog-title"><a href="https://rcanand.hashnode.dev/a-penny-for-deepseek-r1s-thoughts" target="_blank">A Penny for DeepSeek-R1's Thoughts</a></span><span class="blog-read">Hashnode</span></li>
-        <li><span class="blog-date">Jan 2025</span><span class="blog-title"><a href="https://rcanand.hashnode.dev/evaluating-local-models-with-custom-datasets" target="_blank">Evaluating Local Models with Custom Datasets</a></span><span class="blog-read">Hashnode</span></li>
-        <li><span class="blog-date">Jan 2025</span><span class="blog-title"><a href="https://rcanand.hashnode.dev/deepseek-r1-thinks-in-cursor" target="_blank">DeepSeek-R1 Thinks in Cursor</a></span><span class="blog-read">Hashnode</span></li>
-        <li><span class="blog-date">Jan 2025</span><span class="blog-title"><a href="https://rcanand.hashnode.dev/ai-disruptors" target="_blank">AI Disruptors</a></span><span class="blog-read">Hashnode</span></li>
-        <li><span class="blog-date">Jan 2025</span><span class="blog-title"><a href="https://medium.com/@rcanand/evaluating-software-by-its-config-cf3bfa9a7eb4" target="_blank">Evaluating Software by its Config</a></span><span class="blog-read">Medium</span></li>
-        <li><span class="blog-date">Dec 2024</span><span class="blog-title"><a href="https://rcanand.hashnode.dev/state-of-ai-end-of-2024-a-brain-dump-wip" target="_blank">State of AI End of 2024: A Brain Dump</a><br><span style="color: var(--text-dim); font-size: 0.9em; font-weight: 400;">Local models, agentic AI, test-time compute, scaling laws.</span></span><span class="blog-read">Hashnode</span></li>
-        <li><span class="blog-date">Sep 2024</span><span class="blog-title"><a href="https://medium.com/@rcanand/rethinking-structured-data-in-a-world-with-ai-92b6e2ec87f0" target="_blank">Rethinking Structured Data in a World with AI</a></span><span class="blog-read">Medium</span></li>
-        <li><span class="blog-date">Sep 2024</span><span class="blog-title"><a href="https://medium.com/@rcanand/switch-to-chatgpt-o1-524fcfafd6f9" target="_blank">Switch to ChatGPT o1</a></span><span class="blog-read">Medium</span></li>
-        <li><span class="blog-date">Sep 2024</span><span class="blog-title"><a href="https://medium.com/@rcanand/using-chat-ai-a8c907756bfe" target="_blank">Using Chat AI</a></span><span class="blog-read">Medium</span></li>
-        <li><span class="blog-date">Sep 2024</span><span class="blog-title"><a href="https://rcanand.hashnode.dev/key-components-of-my-ai-and-technology-stack" target="_blank">Key Components of My AI and Technology Stack</a></span><span class="blog-read">Hashnode</span></li>
-        <li><span class="blog-date">Aug 2024</span><span class="blog-title"><a href="https://rcanand.hashnode.dev/what-could-reduce-current-ai-demand-for-gpus" target="_blank">What Could Reduce Current AI Demand for GPUs</a></span><span class="blog-read">Hashnode</span></li>
-        <li><span class="blog-date">Jul 2024</span><span class="blog-title"><a href="https://rcanand.hashnode.dev/ai-assisted-software-development" target="_blank">AI Assisted Software Development</a></span><span class="blog-read">Hashnode</span></li>
-        <li><span class="blog-date">Jun 2024</span><span class="blog-title"><a href="https://rcanand.hashnode.dev/managing-ai-anxiety" target="_blank">Managing AI Anxiety</a></span><span class="blog-read">Hashnode</span></li>
+        {% for e in site.data.writing %}
+        <li><span class="blog-date">{{ e.date }}</span><span class="blog-title"><a href="{{ e.url }}">{{ e.title }}</a>{% if e.note %}<span class="post-excerpt">{{ e.note }}</span>{% endif %}</span><span class="blog-read">{{ e.where }}</span></li>
+        {% endfor %}
       </ul>
-
-      <div style="margin-top: 1.25rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
-        <a href="https://x.com/rcanand/articles" class="btn" target="_blank">Articles on X</a>
-        <a href="https://rcanand.hashnode.dev/" class="btn" target="_blank">Hashnode</a>
-        <a href="https://medium.com/@rcanand" class="btn" target="_blank">Medium</a>
-        <a href="https://rcanand.bearblog.dev" class="btn" target="_blank">Bear Blog</a>
+      <div class="contact-row">
+        <a href="https://x.com/rcanand/articles" class="btn">Articles on X</a>
+        <a href="https://rcanand.hashnode.dev/" class="btn">Hashnode</a>
+        <a href="https://medium.com/@rcanand" class="btn">Medium</a>
+        <a href="https://rcanand.bearblog.dev" class="btn">Bear Blog</a>
       </div>
     </div>
   </section>
@@ -93,8 +63,8 @@ permalink: /blog/
         <h2>YouTube</h2>
       </div>
       <ul class="blog-list">
-        <li><span class="blog-date">Video</span><span class="blog-title"><a href="https://www.youtube.com/watch?v=9nFDAYEJsDs" target="_blank">Haixu: Mathematics Visual Guide</a><br><span style="color: var(--text-dim); font-size: 0.9em; font-weight: 400;">AI-generated educational visual guide with AI voiceover, showcasing the haixu pipeline.</span></span><span class="blog-read">YouTube</span></li>
-        <li><span class="blog-date">Video</span><span class="blog-title"><a href="https://www.youtube.com/watch?v=J86s9a1RUQo" target="_blank">Meon - 25 Product Demos</a><br><span style="color: var(--text-dim); font-size: 0.9em; font-weight: 400;">Complete series of product demos and tutorials for the Meon no-code web platform (2014).</span></span><span class="blog-read">YouTube</span></li>
+        <li><span class="blog-date">Video</span><span class="blog-title"><a href="https://www.youtube.com/watch?v=9nFDAYEJsDs" target="_blank">Haixu: Mathematics Visual Guide</a><span class="post-excerpt">AI-generated educational visual guide with AI voiceover, showcasing the haixu pipeline.</span></span><span class="blog-read">YouTube</span></li>
+        <li><span class="blog-date">Video</span><span class="blog-title"><a href="https://www.youtube.com/watch?v=J86s9a1RUQo" target="_blank">Meon - 25 Product Demos</a><span class="post-excerpt">Complete series of product demos and tutorials for the Meon no-code web platform (2014).</span></span><span class="blog-read">YouTube</span></li>
       </ul>
     </div>
   </section>

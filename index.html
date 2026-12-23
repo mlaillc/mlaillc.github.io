@@ -3,430 +3,163 @@ layout: default
 title: Home
 permalink: /
 ---
-
-<header class="hero">
+<main>
+  <header class="hero hero-home">
     <div class="container">
-        <p class="hero-eyebrow">MLAI LLC</p>
-        <h1>
-            End-user-focused, local-first, privacy-focused, personalized AI
-            experiences.
-        </h1>
-        <p class="hero-desc">
-            Privacy-focused AI experiences for individual end users.
-            Local-first, hosted only when needed. From personalized agents to
-            educational comics to developer tools.
-        </p>
-        <div class="hero-actions">
-            <a
-                href="https://maibook.app"
-                class="btn btn-primary"
-                target="_blank"
-                >Try Maibook</a
-            >
-            <a href="/blog/products/" class="btn">Products</a>
-        </div>
+      <h1>Personal AI that runs on your own computer</h1>
+      <p class="hero-sub">
+        MLAI LLC builds local-first, private AI for individual people: agents, developer tools,
+        Obsidian plugins and illustrated guides. Hosted models come in only when a task needs them.
+      </p>
+      <div class="hero-actions">
+        <a href="https://maibook.app" class="btn btn-fill">Try Maibook</a>
+        <a href="/blog/products/" class="btn">See all products</a>
+      </div>
     </div>
-</header>
+  </header>
 
-<section>
-    <div class="container">
-        <div class="sec-head">
-            <h2>Maibook - your third brain</h2>
-            <span class="sec-label">New - free to try</span>
-        </div>
-        <p>
-            Maibook is a local, private community of AI members personalized
-            based on your interests, discussing things you care about. Free to
-            try.
-        </p>
-        <ul style="margin: 1rem 0 1.25rem 1.5rem; color: var(--text-dim)">
-            <li>Personalized AI agents that respond to your every request</li>
-            <li>Works behind the scenes so you can focus on your priorities</li>
-            <li>
-                Local-first desktop app for Mac and Windows running local AI
-                models
-            </li>
+  <div class="container">
+    <div class="runs">
+      <section class="runs-device" aria-labelledby="runs-device">
+        <h2 id="runs-device">On your device</h2>
+        <p class="runs-note">Installed by you, working on your own files.</p>
+        <ul class="runs-list">
+          {% for p in site.data.runs.device %}
+          <li><a href="{{ p.url }}">{{ p.name }}</a><span>{{ p.note }}</span></li>
+          {% endfor %}
         </ul>
-        <div class="hero-actions">
-            <a
-                href="https://maibook.app"
-                class="btn btn-primary"
-                target="_blank"
-                >maibook.app</a
-            >
-            <a
-                href="https://rcanand.gumroad.com/l/maibook_member"
-                class="btn"
-                target="_blank"
-                >Get Maibook</a
-            >
-            <a href="https://maibook.app/docs.html" class="btn" target="_blank"
-                >Docs</a
-            >
+        <div class="runs-cross">
+          <a href="{{ site.data.runs.cross.url }}">{{ site.data.runs.cross.name }}</a>
+          <span>{{ site.data.runs.cross.note }}</span>
         </div>
-    </div>
-</section>
-
-<section>
-    <div class="container">
-        <div class="sec-head">
-            <h2>Core principles</h2>
-        </div>
-        <ul style="margin-left: 1.5rem">
-            <li>
-                <strong>Personalized - end-user focused.</strong> Focus on the
-                end user - whether at work, at home, or as a parent.
-            </li>
-            <li>
-                <strong>Local-first AI.</strong> On-device inference where it
-                works (Apple MLX, Ollama, local LLMs); hosted models when the
-                task demands it. Your data stays on your machine by default.
-            </li>
-            <li>
-                <strong>Privacy by default.</strong> No ad telemetry. No
-                accounts that extract you. Tools that respect that you own your
-                data and your attention.
-            </li>
-            <li>
-                <strong>Often early.</strong> Twenty years of independently
-                arriving at ideas before they became mainstream - no-code,
-                visual knowledge graphs,
-                <a
-                    href="https://github.com/karpathy/llm-council"
-                    target="_blank"
-                    rel="noopener"
-                    >multi-LLM councils</a
-                >, AI second brains.
-            </li>
+      </section>
+      <section class="runs-web" aria-labelledby="runs-web">
+        <h2 id="runs-web">On the web</h2>
+        <p class="runs-note">Free, with no account.</p>
+        <ul class="runs-list">
+          {% for p in site.data.runs.web %}
+          <li><a href="{{ p.url }}">{{ p.name }}</a><span>{{ p.note }}</span></li>
+          {% endfor %}
         </ul>
+      </section>
     </div>
-</section>
+  </div>
 
-<section>
+  <section>
     <div class="container">
-        <div class="sec-head">
-            <h2>What we build</h2>
-            <span class="sec-label"
-                ><a href="/blog/products/">Full catalog &rarr;</a></span
-            >
+      <div class="sec-head"><h2>Maibook, your third brain</h2></div>
+      <div class="feature">
+        <div>
+          <p>
+            The second brain is an AI snapshot of you. The third brain is an ongoing AI live-streaming
+            feed of your activity. Maibook is a local, private community of AI members, personalized to
+            your interests and discussing the things you care about.
+          </p>
+          <div class="hero-actions">
+            <a href="https://rcanand.gumroad.com/l/maibook_member" class="btn btn-fill">Get Maibook</a>
+            <a href="https://maibook.app/docs.html" class="btn">Read the docs</a>
+          </div>
         </div>
-        <ul class="post-list">
-            <li>
-                <span class="post-date">macOS - Windows</span>
-                <span class="post-title">
-                    <a href="https://maibook.app" target="_blank">Maibook</a>
-                    <span class="post-excerpt"
-                        >Your third brain. A private community of personalized
-                        AI agents expanding on your every activity. Local-first
-                        desktop app.</span
-                    >
-                </span>
-            </li>
-            <li>
-                <span class="post-date">Web - $1+</span>
-                <span class="post-title">
-                    <a
-                        href="https://rcanand.gumroad.com/l/ccviewer"
-                        target="_blank"
-                        >Claude Code CLI Viewer</a
-                    >
-                    <span class="post-excerpt"
-                        >Dark-mode viewer for Claude Code CLI sessions. Browse,
-                        search, and visualize AI coding sessions.</span
-                    >
-                </span>
-            </li>
-            <li>
-                <span class="post-date">68 - 9 kindle</span>
-                <span class="post-title">
-                    <a href="/blog/products/#haixu-visual-guides"
-                        >Haixu Visual Guides</a
-                    >
-                    <span class="post-excerpt"
-                        >AI-powered educational comics spanning science,
-                        history, culture, technology. 68+ published on Gumroad,
-                        9 books on Amazon Kindle.</span
-                    >
-                </span>
-            </li>
-            <li>
-                <span class="post-date">macOS - MLX</span>
-                <span class="post-title">
-                    <a href="https://ahai.app" target="_blank">ahai</a>
-                    <span class="post-excerpt"
-                        >Local AI idea discovery for Mac. Scans markdown files
-                        to surface forgotten ideas. 100% private, Apple Silicon
-                        optimized.</span
-                    >
-                </span>
-            </li>
+        <ul>
+          <li>Personalized agents that respond to your every request</li>
+          <li>Works behind the scenes so you can focus on your priorities</li>
+          <li>Runs local AI models on Mac and Windows</li>
+          <li>Free to try</li>
         </ul>
+      </div>
     </div>
-</section>
+  </section>
 
-<section>
+  <section>
     <div class="container">
-        <div class="sec-head">
-            <h2>Deeper interests in AI / AGI</h2>
-            <span class="sec-label"
-                ><a href="/blog/research/">Full paper list &rarr;</a></span
-            >
-        </div>
-        <p>Research and architecture threads we follow.</p>
-        <ul style="margin-left: 1.5rem">
-            <li>
-                <strong
-                    ><a
-                        href="https://yann.lecun.com/"
-                        target="_blank"
-                        rel="noopener"
-                        >World models</a
-                    ></strong
-                >
-                - Yann LeCun's V-JEPA and world-model program.
-            </li>
-            <li>
-                <strong
-                    ><a
-                        href="https://www.numenta.com/"
-                        target="_blank"
-                        rel="noopener"
-                        >Thousand Brains</a
-                    ></strong
-                >
-                - Jeff Hawkins and Numenta. Cortical columns, voting-based
-                representation.
-            </li>
-            <li>
-                <strong
-                    ><a
-                        href="https://karpathy.ai/"
-                        target="_blank"
-                        rel="noopener"
-                        >Andrej Karpathy</a
-                    ></strong
-                >
-                - Projects, posts, and explainers on LLMs and learning.
-            </li>
-            <li>
-                <strong
-                    ><a
-                        href="https://simonwillison.net/"
-                        target="_blank"
-                        rel="noopener"
-                        >Simon Willison</a
-                    ></strong
-                >
-                - Daily-updated blog on LLMs, tools, and practical AI.
-            </li>
-            <li>
-                <strong
-                    ><a
-                        href="https://en.wikipedia.org/wiki/Computational_neuroscience"
-                        target="_blank"
-                        rel="noopener"
-                        >Computational / cognitive neuroscience</a
-                    ></strong
-                >
-                - The biological side of intelligence.
-            </li>
-            <li>
-                <strong
-                    ><a
-                        href="https://en.wikipedia.org/wiki/Neuro-symbolic_AI"
-                        target="_blank"
-                        rel="noopener"
-                        >Neurosymbolic AI</a
-                    ></strong
-                >
-                - Combining learned representations with symbolic reasoning.
-            </li>
-            <li>
-                <strong
-                    ><a
-                        href="http://incompleteideas.net/book/the-book.html"
-                        target="_blank"
-                        rel="noopener"
-                        >Reinforcement learning</a
-                    ></strong
-                >
-                - Sutton & Barto - the canonical text.
-            </li>
-            <li>
-                <strong
-                    ><a
-                        href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
-                        target="_blank"
-                        rel="noopener"
-                        >The Bitter Lesson</a
-                    ></strong
-                >
-                - Sutton.
-            </li>
-            <li>
-                <strong
-                    ><a
-                        href="https://arxiv.org/list/cs.AI/recent"
-                        target="_blank"
-                        rel="noopener"
-                        >Arxiv papers</a
-                    ></strong
-                >
-                - Reading abstracts at the current rate of publication.
-            </li>
-            <li>
-                <strong
-                    ><a
-                        href="https://github.com/ml-explore/mlx"
-                        target="_blank"
-                        rel="noopener"
-                        >Local-first AI</a
-                    ></strong
-                >
-                - Apple MLX. Ollama.
-            </li>
-        </ul>
+      <div class="sec-head">
+        <h2>Comics that explain things</h2>
+        <span class="sec-label"><a href="https://rcanand.gumroad.com">All on Gumroad</a></span>
+      </div>
+      <p class="measure">
+        Modern AI simplified is a new series on how AI works. Haixu is our library of 65 visual
+        guides to science, history, culture and technology, and nine books on Kindle.
+      </p>
+      <div class="covers">
+        <a class="wide" href="https://rcanand.gumroad.com/l/modern-ai-simplified-1"><img src="/assets/cover_modern_ai_1.jpg" alt="Comic page: two engineers work out why a trillion-weight model will not fit in laptop memory" width="1005" height="567">Modern AI simplified, part 1<span>Two comics: how next-word guessing teaches AI to think, and how giant AI fits on your laptop. $3.99.</span></a>
+        <a href="https://rcanand.gumroad.com/l/Coral_reef__1__2"><img src="/assets/thumb_coral_reef.jpg" alt="" loading="lazy">Coral Reef</a>
+        <a href="https://rcanand.gumroad.com/l/Tutankhamuns_Tomb__1__2"><img src="/assets/thumb_tutankhamun.jpg" alt="" loading="lazy">Tutankhamun's Tomb</a>
+        <a href="https://rcanand.gumroad.com/l/Ecosystem__1__2"><img src="/assets/thumb_ecosystem.jpg" alt="" loading="lazy">Ecosystem</a>
+        <a href="https://rcanand.gumroad.com/l/Butterfly__1__2"><img src="/assets/thumb_butterfly.jpg" alt="" loading="lazy">Butterfly</a>
+      </div>
+      <div class="contact-row">
+        <a href="https://rcanand.gumroad.com/l/free_launch_bundle" class="btn">Get the free launch pack</a>
+        <a href="https://www.amazon.com/stores/R.-C.-Anand/author/B0DNY6PYPW" class="btn">See the Kindle books</a>
+      </div>
     </div>
-</section>
+  </section>
 
-<section>
+  <section>
     <div class="container">
-        <div class="sec-head">
-            <h2>Tools we use now</h2>
+      <div class="sec-head"><h2>What we hold to</h2></div>
+      <div class="pair">
+        <div>
+          <h3>Built for the end user</h3>
+          <p>Focus on the person using it, whether at work, at home, or as a parent.</p>
         </div>
-        <ul style="margin-left: 1.5rem">
-            <li>
-                <strong
-                    ><a href="https://www.anthropic.com/claude" target="_blank"
-                        >Claude (Code + apps)</a
-                    ></strong
-                >
-                - Anthropic. Used daily across coding, knowledge work, and
-                Obsidian workflows.
-            </li>
-            <li>
-                <strong
-                    ><a
-                        href="https://deepmind.google/technologies/gemini/"
-                        target="_blank"
-                        >Gemini Nano-Banana</a
-                    ></strong
-                >
-                - Google. Image generation and editing.
-            </li>
-            <li>
-                <strong
-                    ><a href="https://notebooklm.google/" target="_blank"
-                        >Google NotebookLM</a
-                    ></strong
-                >
-                - Google. Paper clusters and long sources.
-            </li>
-            <li>
-                <strong
-                    ><a href="https://asta.allen.ai/" target="_blank"
-                        >Asta</a
-                    ></strong
-                >
-                - Ai2. Literature-discovery agent over Semantic Scholar.
-            </li>
-        </ul>
+        <div>
+          <h3>Local first</h3>
+          <p>On-device inference where it works (Apple MLX, Ollama, local LLMs), hosted models when the task demands it. Your data stays on your machine by default.</p>
+        </div>
+        <div>
+          <h3>Private by default</h3>
+          <p>No ad telemetry. No accounts that extract you. You own your data and your attention.</p>
+        </div>
+        <div>
+          <h3>Often early</h3>
+          <p>Twenty years of independently arriving at ideas before they became mainstream: no-code, visual knowledge graphs, <a href="https://github.com/karpathy/llm-council">multi-LLM councils</a>, AI second brains.</p>
+        </div>
+      </div>
     </div>
-</section>
+  </section>
 
-<section>
+  <section>
     <div class="container">
-        <div class="sec-head">
-            <h2>Latest insights</h2>
-            <span class="sec-label"
-                ><a href="/blog/insights/">All insights &rarr;</a></span
-            >
-        </div>
-        <ul class="post-list">
-            <li>
-                <span class="post-date">May 2026</span>
-                <span class="post-title">
-                    <a
-                        href="https://x.com/rcanand/status/2053877070141481026"
-                        target="_blank"
-                        >Rich personalized UI with AI</a
-                    >
-                    <span class="post-excerpt"
-                        >Four modes for generating personalized AI UI -
-                        single-page HTML, web servers, native wrappers, and
-                        source-driven auto-generation. The thesis behind Maibook
-                        and the rest of MLAI's lineup.</span
-                    >
-                </span>
-            </li>
-            <li>
-                <span class="post-date">May 2026</span>
-                <span class="post-title">
-                    <a
-                        href="https://x.com/rcanand/status/2051780995968536934"
-                        target="_blank"
-                        >How to use AI effectively - the missing manual</a
-                    >
-                    <span class="post-excerpt"
-                        >Pick the best model you have, invest in the first
-                        prompt, debug by fixing the prompt and re-running. A
-                        practical guide to getting senior-level work from any AI
-                        assistant.</span
-                    >
-                </span>
-            </li>
-            <li>
-                <span class="post-date">Jan 2026</span>
-                <span class="post-title">
-                    <a
-                        href="https://x.com/rcanand/status/2015173940969439666"
-                        target="_blank"
-                        >The Best Harness Beats the Best Model</a
-                    >
-                    <span class="post-excerpt"
-                        >The code+prompt layer matters more than the model in
-                        2026. Small and open models in a good harness rival
-                        frontier models for most tasks.</span
-                    >
-                </span>
-            </li>
-            <li>
-                <span class="post-date">Dec 2025</span>
-                <span class="post-title">
-                    <a
-                        href="https://x.com/rcanand/status/1995704040819413492"
-                        target="_blank"
-                        >Building ahai - what, how, why</a
-                    >
-                    <span class="post-excerpt"
-                        >A transparent decision log for ahai: local-first MLX,
-                        Mac-only, $19+ one-time pricing, no subscriptions, MLX
-                        over Ollama, US-origin default model, and why the
-                        "open-source as bait" model is morally worse than
-                        transparent paid.</span
-                    >
-                </span>
-            </li>
-            <li>
-                <span class="post-date">Nov 2025</span>
-                <span class="post-title">
-                    <a
-                        href="https://x.com/rcanand/status/1995191595919118720"
-                        target="_blank"
-                        >My AI coding mindset</a
-                    >
-                    <span class="post-excerpt"
-                        >A compact manifesto on working with AI assistants -
-                        end-to-end ownership, recursive task decomposition,
-                        tests as immutable contracts, dual-doc patterns,
-                        parallel sessions designed for diversity.</span
-                    >
-                </span>
-            </li>
-        </ul>
-        <div class="hero-actions" style="margin-top: 1rem">
-            <a href="/blog/insights/" class="btn">All insights</a>
-            <a href="/blog/" class="btn">All blog content</a>
-        </div>
+      <div class="sec-head">
+        <h2>AI news</h2>
+        <span class="sec-label"><a href="https://rcanand.com/news/">All editions</a></span>
+      </div>
+      <ul class="post-list">
+        {% assign news = site.data.writing | where: "kind", "news" %}
+        {% for e in news limit:3 %}
+        <li>
+          <span class="post-date">{{ e.date }}</span>
+          <span class="post-title"><a href="{{ e.url }}">{{ e.title }}</a><span class="post-excerpt">{{ e.note }}</span></span>
+        </li>
+        {% endfor %}
+        <li>
+          <span class="post-date">Catalog</span>
+          <span class="post-title"><a href="https://rcanand.com/pages/made_by_ai/">Made by AI</a><span class="post-excerpt">Videos and motion graphics made with LLMs, sorted by the patterns behind them.</span></span>
+        </li>
+      </ul>
     </div>
-</section>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="sec-head">
+        <h2>Insights</h2>
+        <span class="sec-label"><a href="/blog/">All writing</a></span>
+      </div>
+      <ul class="post-list">
+        {% assign picks = site.data.writing | where: "featured", true %}
+        {% for e in picks %}
+        <li>
+          <span class="post-date">{{ e.date }}</span>
+          <span class="post-title"><a href="{{ e.url }}">{{ e.title }}</a><span class="post-excerpt">{{ e.note }}</span></span>
+        </li>
+        {% endfor %}
+      </ul>
+      <div class="contact-row">
+        <a href="/blog/insights/" class="btn">Read the X threads</a>
+        <a href="/blog/research/" class="btn">Papers we follow</a>
+        <a href="https://rcanand.com/blog/my-ai-stack/" class="btn">Tools we use now</a>
+      </div>
+    </div>
+  </section>
+</main>

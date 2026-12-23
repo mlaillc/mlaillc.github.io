@@ -1,13 +1,13 @@
-<nav>
+<nav aria-label="Main">
   <div class="container">
-    <a href="/" class="nav-brand">MLAI LLC</a>
+    <a href="/" class="nav-logo">MLAI LLC</a>
     <div class="nav-links">
-      <a href="/"{% if page.url == "/" %} class="active"{% endif %}>Home</a>
-      <a href="/blog/insights/"{% if page.url == "/blog/insights/" %} class="active"{% endif %}>Insights</a>
-      <a href="/blog/research/"{% if page.url == "/blog/research/" %} class="active"{% endif %}>Research</a>
-      <a href="/blog/products/"{% if page.url == "/blog/products/" %} class="active"{% endif %}>Products</a>
-      <a href="/blog/"{% if page.url == "/blog/" %} class="active"{% endif %}>Blog</a>
-      <a href="/about/"{% if page.url == "/about/" or page.url == "/about.html" %} class="active"{% endif %}>About</a>
+      <a href="/"{% if page.url == "/" %} class="active" aria-current="page"{% endif %}>Home</a>
+      <a href="/blog/products/"{% if page.url == "/blog/products/" %} class="active" aria-current="page"{% endif %}>Products</a>
+      <a href="/blog/insights/"{% if page.url == "/blog/insights/" %} class="active" aria-current="page"{% endif %}>Insights</a>
+      <a href="/blog/research/"{% if page.url == "/blog/research/" %} class="active" aria-current="page"{% endif %}>Research</a>
+      <a href="/blog/"{% if page.url == "/blog/" %} class="active" aria-current="page"{% endif %}>Blog</a>
+      <a href="/about/"{% if page.url == "/about/" %} class="active" aria-current="page"{% endif %}>About</a>
     </div>
   </div>
 </nav>
